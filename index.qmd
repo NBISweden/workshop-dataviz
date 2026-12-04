@@ -75,6 +75,8 @@ After this workshop, you should be able to:
 #### Beginner level
 ::: {.detail-list .checks}
 
+- {{< fa check >}} Select appropriate chart types to effectively communicate data
+- {{< fa check >}} Identify and avoid common data visualisation mistakes
 - {{< fa check >}} Handle data in R for visualizations
 - {{< fa check >}} Apply the grammar efficiently in ggplot to obtain the desired plot
 - {{< fa check >}} Combine different data and/or different plots that are of publication-grade
@@ -135,6 +137,10 @@ This workshop typically runs once a year in spring (Mar/Apr/May). Upcoming works
 
 ## Registration
 
+::: {.panel-tabset}
+
+### Sweden
+
 ::: {.details-section .fees}
 
 #### Course fees
@@ -192,12 +198,16 @@ Workshop week (Tuesday to Thursday)
 :::
 :::
 
-::: {.details-section .hero .hidden}
-{{< fa circle-check >}} Applications yet to open
+::: {.details-section .hero }
+{{< fa circle-check >}} Applications are now open
 
-[{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}} Lund, Umeå and Tartu (Estonia)]{.detail}
+[{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}} Lund, Umeå]{.detail}
 
-[[[{{< fa square-pen >}} Apply now]{.large .text-whitesmoke}](){target="_blank" rel="noopener"}]{.btn .btn-primary}
+[[[{{< fa square-pen >}} Apply now]{.large .text-whitesmoke}](https://forms.gle/w1Cr4ihDDeLXaSzq6){target="_blank" rel="noopener"}]{.btn .btn-primary}
+:::
+
+### Estonia
+
 :::
 
 ## Instances
@@ -228,6 +238,6 @@ By participating in this workshop, you agree to the [NBIS Code of Conduct](https
 
 ---
 
-![](assets/logos/nbis-scilifelab.png){height="26px" fig-alt="NBIS, SciLifeLab and NGI logos"}
+![](assets/logos/nbis-scilifelab-elixir_est.svg){height="30px" fig-alt="NBIS, SciLifeLab and Elixir-est logos"}
 
-<p class="small"><a href="https://nbisweden.github.io/workshop-dataviz">Advanced Data Visualization</a>, a workshop created by <a href="https://nbis.se/">National Bioinformatics Infrastructure (NBIS)</a> and licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></p>
+<p class="small"><a href="https://nbisweden.github.io/workshop-dataviz">Advanced Data Visualization</a>, a workshop created by <a href="https://nbis.se/">National Bioinformatics Infrastructure (NBIS)</a> in colloboration with <a href="https://elixir.ut.ee/">Elixir-Estonia</a> and licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></p>
