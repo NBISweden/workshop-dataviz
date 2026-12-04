@@ -20,12 +20,11 @@ toastui:
     popupDetailItems:
       - attendees
       - calendar
+    autoHourRange: 1
     week:
       workweek: true
       taskView: false
       eventView: ['time']
-      hourStart: 7
-      hourEnd: 19
       showNowIndicator: false
     calendars:
       - id: "session"
@@ -46,6 +45,12 @@ toastui:
         backgroundColor: "#E8DAEF"
         dragBackgroundColor: "#E8DAEF"
         borderColor: "#BB8FCE"
+      - id: "tutorial"
+        name: "Only tutorial and no lecture"
+        color: inherit
+        backgroundColor: "#D5F5E3"
+        dragBackgroundColor: "#D5F5E3"
+        borderColor: "#82E0AA"
 format:
   html
 ---

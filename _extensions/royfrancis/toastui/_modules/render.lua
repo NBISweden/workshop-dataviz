@@ -181,8 +181,9 @@ end
 --- @param event_detail_items table|nil
 --- @param popup_detail_items table|nil
 --- @param auto_hour_range boolean
+--- @param auto_hour_range_padding number|nil hours added on each side
 --- @return PandocRawBlock
-function M.render_calendar_block(opts, calendars, events, initial_date, show_nav, height, timegrid_height, time_format, event_detail_items, popup_detail_items, auto_hour_range)
+function M.render_calendar_block(opts, calendars, events, initial_date, show_nav, height, timegrid_height, time_format, event_detail_items, popup_detail_items, auto_hour_range, auto_hour_range_padding)
   local container_id = next_calendar_id()
   local html_parts = {}
   local has_custom_popup_details = false
@@ -463,8 +464,9 @@ function M.render_calendar_block(opts, calendars, events, initial_date, show_nav
       if (maxHour == null || endHour > maxHour) maxHour = endHour;
     });
     if (minHour == null || maxHour == null) return;
-    if (!hasHourStart) weekOpts.hourStart = minHour;
-    if (!hasHourEnd) weekOpts.hourEnd = maxHour;
+    var pad = ]] .. tostring(tonumber(auto_hour_range_padding) or 0) .. [[;
+    if (!hasHourStart) weekOpts.hourStart = Math.max(0, Math.floor(minHour - pad));
+    if (!hasHourEnd) weekOpts.hourEnd = Math.min(24, Math.ceil(maxHour + pad));
   })();]])
     end
   end

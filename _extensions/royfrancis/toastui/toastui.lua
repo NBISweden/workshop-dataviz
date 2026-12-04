@@ -46,6 +46,7 @@ local function render_shortcode(args, kwargs, meta, raw_args, context)
 
     local show_nav = config.show_nav(cfg)
     local auto_hour_range = config.auto_hour_range_enabled(cfg)
+    local auto_hour_range_padding = config.auto_hour_range_padding(cfg)
     local height = utils.normalize_height(cfg.height)
     local timegrid_height = cfg.timegridHeight or "200%"
 
@@ -61,6 +62,7 @@ local function render_shortcode(args, kwargs, meta, raw_args, context)
       height = height,
       timegrid_height = timegrid_height,
       auto_hour_range = auto_hour_range,
+      auto_hour_range_padding = auto_hour_range_padding,
       errors = event_errors or {},
     }
   end)
@@ -85,7 +87,8 @@ local function render_shortcode(args, kwargs, meta, raw_args, context)
       result.time_format,
       result.event_detail_items,
       result.popup_detail_items,
-      result.auto_hour_range
+      result.auto_hour_range,
+      result.auto_hour_range_padding
     )
   end)
 

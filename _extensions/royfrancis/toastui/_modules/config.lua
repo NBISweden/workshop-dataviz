@@ -228,4 +228,14 @@ function M.auto_hour_range_enabled(cfg)
   return true
 end
 
+--- Hours of padding added on each side by autoHourRange.
+--- `autoHourRange: true` -> 0; `autoHourRange: 1` -> 1 hour.
+--- @param cfg table
+--- @return number
+function M.auto_hour_range_padding(cfg)
+  local n = tonumber(cfg.autoHourRange)
+  if n == nil or n < 0 then return 0 end
+  return n
+end
+
 return M
