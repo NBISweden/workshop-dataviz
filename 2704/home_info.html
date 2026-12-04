@@ -193,7 +193,7 @@ background-size: cover;
 <section id="location" class="level2">
 <h2 class="anchored" data-anchor-id="location">Location</h2>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Lund</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Lund</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Umeå</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">Tartu</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href="">Tallinn</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <!-- update map markers in _metadata.yml -->
@@ -290,17 +290,224 @@ Sweden</p>
 </ul>
 <p>The venue and hotels are also marked on the map.</p>
 <p>For Lund city buses, tram, regional buses and regional trains, use <a href="https://www.skanetrafiken.se/">skanetrafiken.se</a>. You can buy a ticket at the central station in Lund or at the regional bus (card only). You can also use the app <a href="https://www.skanetrafiken.se/biljetter/app2/">Skånetrafiken</a>. From the Lund C the easiest is to take the tram from <strong>Clemenstorget</strong> towards <strong>ESS</strong> and get off at <strong>Lund LTH</strong>. The trip take about 4 minutes and a tram leaves about four times an hour.</p>
-</div>
-</div>
-</div>
 <section id="lunch" class="level3">
 <h3 class="anchored" data-anchor-id="lunch">Lunch</h3>
-<p>The lunches during the course will be provided at <strong>Cafe Bryggan</strong> located at the <strong>IKDC</strong> building which is a 10 minute walk from the course. The restaurant menu can be found <a href="https://mersmak.me/vara-stallen/bryggan/">here</a>.</p>
+<p>The location and details will be updated once we have a confirmation.</p>
+<!--
+The lunches during the course will be provided at **Cafe Bryggan** located at the **IKDC** building which is a 10 minute walk from the course. The restaurant menu can be found [here](https://mersmak.me/vara-stallen/bryggan/).
+-->
 </section>
 <section id="dinner" class="level3">
 <h3 class="anchored" data-anchor-id="dinner">Dinner</h3>
-<p>The dinner will be at <strong>Lundabryggeriets Ölkällare</strong>, a local brewery and restaurant located in Lund. The address is Sankt Laurentiigatan 5 A, 222 21 Lund. The restaurant is a 10-15 minute walk from the course venue. The menu can be found <a href="https://lundabryggeriet.se/olkallaren/">here</a>. We will walk there together from the course venue at 17:00.</p>
+<p>The location and details will be updated once we have a confirmation.</p>
+<!--
+The dinner will be at **Lundabryggeriets Ölkällare**, a local brewery and restaurant located in Lund. The address is Sankt Laurentiigatan 5 A, 222 21 Lund. The restaurant is a 10-15 minute walk from the course venue. The menu can be found [here](https://lundabryggeriet.se/olkallaren/). We will walk there together from the course venue at 17:00. 
+-->
 </section>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<p></p><div id="quarto-leaflet-map-2" class="quarto-leaflet-map" style="height: 400px; width: 100%;"></div>
+<script>
+if (typeof L.Icon.Default.imagePath !== "string") {
+  var _ql = document.querySelector('link[href*="quarto-leaflet"][href$="leaflet.css"]');
+  if (_ql) { L.Icon.Default.imagePath = _ql.href.replace(/leaflet\.css$/, "") + "images/"; }
+}
+window.__quartoLeafletMaps = window.__quartoLeafletMaps || [];
+window.__quartoLeafletWireReveal = window.__quartoLeafletWireReveal || function() {
+  if (window.__quartoLeafletRevealFix || typeof Reveal === "undefined") { return; }
+  window.__quartoLeafletRevealFix = true;
+  var _qlRefresh = function() {
+    setTimeout(function() {
+      window.__quartoLeafletMaps.forEach(function(m) {
+        if (m && typeof m.invalidateSize === "function") { m.invalidateSize(true); }
+      });
+    }, 60);
+  };
+  Reveal.on("ready", _qlRefresh);
+  Reveal.on("slidechanged", _qlRefresh);
+  Reveal.on("resize", _qlRefresh);
+  _qlRefresh();
+};
+window.__quartoLeafletWireReveal();
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", window.__quartoLeafletWireReveal, {once: true});
+} else {
+  setTimeout(window.__quartoLeafletWireReveal, 0);
+}
+var quartoLeafletMap2 = L.map('quarto-leaflet-map-2', {"center":[63.811592577268,20.286202509922],"zoom":12});
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {"attribution":"&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors"}).addTo(quartoLeafletMap2);
+var _icon = L.divIcon({html: "<span class=\"quarto-leaflet-icon-pin\" style=\"--ql-icon-size:14px;--ql-pin-size:37px;--ql-pin-color:#E74856;\"><i class=\"fa-solid fa-location-pin quarto-leaflet-icon-pin-bg\" aria-hidden=\"true\"></i><i class=\"fa-solid fa-briefcase quarto-leaflet-icon-glyph\" aria-hidden=\"true\"></i></span>", className: "leaflet-div-icon-custom", iconSize: [37, 37], iconAnchor: [18, 37]});
+var _m = L.marker([63.8206,20.3056], {icon: _icon}).addTo(quartoLeafletMap2);
+_m.bindPopup("<p>Room NAT.D.370 <br> Naturvetarhuset plan 3 <br> Umeå University <br>\n90187 Umeå</p>", {offset: [0,-37]});
+_m.bindTooltip("Venue", {offset: [19,-19]});
+var _icon = L.divIcon({html: "<span class=\"quarto-leaflet-icon-pin\" style=\"--ql-icon-size:14px;--ql-pin-size:37px;--ql-pin-color:#8E8CD8;\"><i class=\"fa-solid fa-location-pin quarto-leaflet-icon-pin-bg\" aria-hidden=\"true\"></i><i class=\"fa-solid fa-train quarto-leaflet-icon-glyph\" aria-hidden=\"true\"></i></span>", className: "leaflet-div-icon-custom", iconSize: [37, 37], iconAnchor: [18, 37]});
+var _m = L.marker([63.830098107373,20.266805019844], {icon: _icon}).addTo(quartoLeafletMap2);
+_m.bindPopup("<p>Centralstation<br> Järnvägstorget<br> 90328 Umeå</p>", {offset: [0,-37]});
+_m.bindTooltip("Centralstation", {offset: [19,-19]});
+var _icon = L.divIcon({html: "<span class=\"quarto-leaflet-icon-pin\" style=\"--ql-icon-size:14px;--ql-pin-size:37px;--ql-pin-color:#8E8CD8;\"><i class=\"fa-solid fa-location-pin quarto-leaflet-icon-pin-bg\" aria-hidden=\"true\"></i><i class=\"fa-solid fa-plane quarto-leaflet-icon-glyph\" aria-hidden=\"true\"></i></span>", className: "leaflet-div-icon-custom", iconSize: [37, 37], iconAnchor: [18, 37]});
+var _m = L.marker([63.793087047163,20.289333642478], {icon: _icon}).addTo(quartoLeafletMap2);
+_m.bindPopup("<p>Flygplatsvägen 32<br> 90422 Umeå</p>", {offset: [0,-37]});
+_m.bindTooltip("Airport", {offset: [19,-19]});
+var _icon = L.divIcon({html: "<span class=\"quarto-leaflet-icon-pin\" style=\"--ql-icon-size:14px;--ql-pin-size:37px;--ql-pin-color:#8E8CD8;\"><i class=\"fa-solid fa-location-pin quarto-leaflet-icon-pin-bg\" aria-hidden=\"true\"></i><i class=\"fa-solid fa-bus quarto-leaflet-icon-glyph\" aria-hidden=\"true\"></i></span>", className: "leaflet-div-icon-custom", iconSize: [37, 37], iconAnchor: [18, 37]});
+var _m = L.marker([63.826203767196,20.268286563856], {icon: _icon}).addTo(quartoLeafletMap2);
+_m.bindPopup("<p>Vasaplan<br> 90329 Umeå</p>", {offset: [0,-37]});
+_m.bindTooltip("Vasaplan Bus station", {offset: [19,-19]});
+window.__quartoLeafletMaps.push(quartoLeafletMap2);
+</script><p></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Address
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Room NAT.D.370<br>
+Naturvetarhuset plan 3<br>
+Umeå University<br>
+90187 Umeå<br>
+Sweden</p>
+<p><a href="https://link.mazemap.com/e1MBgNf9">Mazemap</a></p>
+</div>
+</div>
+<p><a href="http://tabussen.nu/ultra/english/"><strong>Umeå city buses</strong></a>: There are several options to pay your bus ticket, including on the bus (credit card only) or in advance either online or using the app, or in the ticket machines at Vasaplan or Umeå Airport. It is cheaper to buy the ticket in advance. More information can be found at <a href="https://www.tabussen.nu/ultra/english/where-can-i-buy-tickets/">Ultra</a>’s homepage. The bus stop in the city centre is <strong>Vasaplan</strong> and the stops near the course venue are either <strong>Universum</strong> (buses 2, 5, 8 or 9) or <strong>Samhällsvetarhuset</strong> (bus 1). The trip takes about 6-7 min.</p>
+<p><a href="https://www.tabussen.nu/flygbussen/english/"><strong>Airport bus</strong></a>: The airport bus (Bus 80) goes from the airport to <strong>Vasaplan</strong> (the city centre), and takes about 8 min.</p>
+<p>The <a href="https://www.tabussen.nu/ultra/planera-resa/">travel planner</a> can be used to plan your trip.</p>
+<section id="lunch-1" class="level3">
+<h3 class="anchored" data-anchor-id="lunch-1">Lunch</h3>
+<p>The location and details will be updated once we have a confirmation.</p>
+<!--
+The lunches during the course will be provided at **Cafe Bryggan** located at the **IKDC** building which is a 10 minute walk from the course. The restaurant menu can be found [here](https://mersmak.me/vara-stallen/bryggan/).
+-->
+</section>
+<section id="dinner-1" class="level3">
+<h3 class="anchored" data-anchor-id="dinner-1">Dinner</h3>
+<p>The location and details will be updated once we have a confirmation.</p>
+<!--
+The dinner will be at **Lundabryggeriets Ölkällare**, a local brewery and restaurant located in Lund. The address is Sankt Laurentiigatan 5 A, 222 21 Lund. The restaurant is a 10-15 minute walk from the course venue. The menu can be found [here](https://lundabryggeriet.se/olkallaren/). We will walk there together from the course venue at 17:00. 
+-->
+</section>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<p></p><div id="quarto-leaflet-map-3" class="quarto-leaflet-map" style="height: 400px; width: 100%;"></div>
+<script>
+if (typeof L.Icon.Default.imagePath !== "string") {
+  var _ql = document.querySelector('link[href*="quarto-leaflet"][href$="leaflet.css"]');
+  if (_ql) { L.Icon.Default.imagePath = _ql.href.replace(/leaflet\.css$/, "") + "images/"; }
+}
+window.__quartoLeafletMaps = window.__quartoLeafletMaps || [];
+window.__quartoLeafletWireReveal = window.__quartoLeafletWireReveal || function() {
+  if (window.__quartoLeafletRevealFix || typeof Reveal === "undefined") { return; }
+  window.__quartoLeafletRevealFix = true;
+  var _qlRefresh = function() {
+    setTimeout(function() {
+      window.__quartoLeafletMaps.forEach(function(m) {
+        if (m && typeof m.invalidateSize === "function") { m.invalidateSize(true); }
+      });
+    }, 60);
+  };
+  Reveal.on("ready", _qlRefresh);
+  Reveal.on("slidechanged", _qlRefresh);
+  Reveal.on("resize", _qlRefresh);
+  _qlRefresh();
+};
+window.__quartoLeafletWireReveal();
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", window.__quartoLeafletWireReveal, {once: true});
+} else {
+  setTimeout(window.__quartoLeafletWireReveal, 0);
+}
+var quartoLeafletMap3 = L.map('quarto-leaflet-map-3', {"center":[58.385481,26.724761],"zoom":13});
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {"attribution":"&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors"}).addTo(quartoLeafletMap3);
+var _icon = L.divIcon({html: "<span class=\"quarto-leaflet-icon-pin\" style=\"--ql-icon-size:14px;--ql-pin-size:37px;--ql-pin-color:#E74856;\"><i class=\"fa-solid fa-location-pin quarto-leaflet-icon-pin-bg\" aria-hidden=\"true\"></i><i class=\"fa-solid fa-briefcase quarto-leaflet-icon-glyph\" aria-hidden=\"true\"></i></span>", className: "leaflet-div-icon-custom", iconSize: [37, 37], iconAnchor: [18, 37]});
+var _m = L.marker([58.385481,26.724761], {icon: _icon}).addTo(quartoLeafletMap3);
+_m.bindPopup("<p>Rooms 2029 and 2049<br>Delta Building<br> Narva mnt 18<br> 51009\nTartu</p>", {offset: [0,-37]});
+_m.bindTooltip("Venue", {offset: [19,-19]});
+window.__quartoLeafletMaps.push(quartoLeafletMap3);
+</script><p></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Address
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Rooms 2029 and 2049<br>
+Delta building<br>
+Narva mnt 18<br>
+51009 Tartu<br>
+Estonia</p>
+</div>
+</div>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<p></p><div id="quarto-leaflet-map-4" class="quarto-leaflet-map" style="height: 400px; width: 100%;"></div>
+<script>
+if (typeof L.Icon.Default.imagePath !== "string") {
+  var _ql = document.querySelector('link[href*="quarto-leaflet"][href$="leaflet.css"]');
+  if (_ql) { L.Icon.Default.imagePath = _ql.href.replace(/leaflet\.css$/, "") + "images/"; }
+}
+window.__quartoLeafletMaps = window.__quartoLeafletMaps || [];
+window.__quartoLeafletWireReveal = window.__quartoLeafletWireReveal || function() {
+  if (window.__quartoLeafletRevealFix || typeof Reveal === "undefined") { return; }
+  window.__quartoLeafletRevealFix = true;
+  var _qlRefresh = function() {
+    setTimeout(function() {
+      window.__quartoLeafletMaps.forEach(function(m) {
+        if (m && typeof m.invalidateSize === "function") { m.invalidateSize(true); }
+      });
+    }, 60);
+  };
+  Reveal.on("ready", _qlRefresh);
+  Reveal.on("slidechanged", _qlRefresh);
+  Reveal.on("resize", _qlRefresh);
+  _qlRefresh();
+};
+window.__quartoLeafletWireReveal();
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", window.__quartoLeafletWireReveal, {once: true});
+} else {
+  setTimeout(window.__quartoLeafletWireReveal, 0);
+}
+var quartoLeafletMap4 = L.map('quarto-leaflet-map-4', {"center":[59.396034,24.671816],"zoom":13});
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {"attribution":"&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors"}).addTo(quartoLeafletMap4);
+var _icon = L.divIcon({html: "<span class=\"quarto-leaflet-icon-pin\" style=\"--ql-icon-size:14px;--ql-pin-size:37px;--ql-pin-color:#E74856;\"><i class=\"fa-solid fa-location-pin quarto-leaflet-icon-pin-bg\" aria-hidden=\"true\"></i><i class=\"fa-solid fa-briefcase quarto-leaflet-icon-glyph\" aria-hidden=\"true\"></i></span>", className: "leaflet-div-icon-custom", iconSize: [37, 37], iconAnchor: [18, 37]});
+var _m = L.marker([59.396034,24.671816], {icon: _icon}).addTo(quartoLeafletMap4);
+_m.bindPopup("<p>Tallinn University of Technology<br> Ehitajate tee 5<br> 12616\nTallinn</p>", {offset: [0,-37]});
+_m.bindTooltip("Venue", {offset: [19,-19]});
+window.__quartoLeafletMaps.push(quartoLeafletMap4);
+</script><p></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Address
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Specific room and building information will be updated once we have a confirmation.</strong></p>
+<p>Tallinn University of Technology<br>
+Ehitajate tee 5<br>
+19086 Tallinn<br>
+Estonia</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+// leaflet maps in hidden tabs render at 0x0; resize them when their tab is shown
+document.addEventListener("shown.bs.tab", function () {
+  (window.__quartoLeafletMaps || []).forEach(function (m) { m.invalidateSize(); });
+});
+</script>
 </section>
 <section id="organizers" class="level2">
 <h2 class="anchored" data-anchor-id="organizers">Organizers</h2>
@@ -333,16 +540,65 @@ Lokeshwaran Manoharan
 </div>
 </div>
 </article>
+<article id="quarto-team-profiles-jeanettetngrotbioinf-3-3a0156" class="team-child team-card">
+<div class="team-media">
+<img src="assets/images/profile/jeanette-tangrot.webp" alt="Jeanette Tångrot" loading="lazy">
+</div>
+<div class="team-body">
+<div class="name team-name">
+Jeanette Tångrot
+</div>
+<div class="description team-description">
+<p>Bioinformatician, NBIS, Umeå University</p>
 </div>
 </div>
+</article>
+<article id="quarto-team-profiles-dianapilvardatamanag-4-d17a96" class="team-child team-card">
+<div class="team-media">
+<img src="assets/images/profile/diana-pilvar.webp" alt="Diana Pilvar" loading="lazy">
+</div>
+<div class="team-body">
+<div class="name team-name">
+Diana Pilvar
+</div>
+<div class="description team-description">
+<p>Data Manager, Elixir-Estonia, University of Tartu</p>
+</div>
+</div>
+</article>
+<article id="quarto-team-profiles-agnevelthutmeikasass-5-793181" class="team-child team-card">
+<div class="team-media">
+<img src="assets/images/profile/agne-velthut-meikas.webp" alt="Agne Velthut-Meikas" loading="lazy">
+</div>
+<div class="team-body">
+<div class="name team-name">
+Agne Velthut-Meikas
+</div>
+<div class="description team-description">
+<p>Associate Professor, Elixir-Estonia, Tallinn University of Technology</p>
+</div>
+</div>
+</article>
+</div>
+</div>
+<style>
+.quarto-team { --team-dim: 140px; }
+.quarto-team .team-parent { gap: 0.75rem; }
+.quarto-team .team-child .name { font-size: 0.9rem; }
+.quarto-team .team-description { font-size: 0.8rem; }
+</style>
 </section>
 <section id="contact" class="level2">
 <h2 class="anchored" data-anchor-id="contact">Contact</h2>
-<p>This workshop is run by the <strong>National Bioinformatics Infrastructure Sweden (NBIS)</strong>. NBIS is a platform that is part of <strong>SciLifeLab</strong>.</p>
-<p>If you would like to get in touch with us regarding this workshop, please <a href="mailto:edu.plotting.r%40nbis.se">contact us</a>.</p>
+<p>This workshop is run by the <strong>National Bioinformatics Infrastructure Sweden (NBIS)</strong> in colloboration with <strong>Elixir-Estonia</strong>. NBIS is a platform that is part of <strong>SciLifeLab</strong> in Sweden.</p>
+<p>If you would like to get in touch with us regarding this workshop, please contact us with the emails below:</p>
+<ul>
+<li><a href="mailto:edu.plotting.r%40nbis.se">Sweden</a></li>
+<li><a href="mailto:elixir%40ut.ee">Estonia</a></li>
+</ul>
 <p>If you would like to get in touch with us regarding the course at GitHub, kindly write to us at the <a href="https://github.com/NBISweden/workshop-dataviz/issues">issues</a> page.</p>
 <hr>
-<p><a href="assets/logos/nbis-scilifelab.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="assets/logos/nbis-scilifelab.svg" height="26"></a></p>
+<p><a href="assets/logos/nbis-scilifelab-elixir_est.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="assets/logos/nbis-scilifelab-elixir_est.svg" height="30"></a></p>
 
 
 </section>
