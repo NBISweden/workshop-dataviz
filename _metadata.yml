@@ -128,9 +128,9 @@ leaflet:
       - tooltip: Venue
         icon: "fa-solid fa-briefcase"
         icon-color: "#E74856"
-        lat: 63.820019
-        lon: 20.307814
-        popup: "Room UB341<br> Universitetsbiblioteket plan 3<br> Umeå University<br> 90187 Umeå"
+        lat: 63.8206
+        lon: 20.3056
+        popup: "Room NAT.D.370 <br> Naturvetarhuset plan 3 <br> Umeå University <br> 90187 Umeå"
       - tooltip: "Centralstation"
         icon: "fa-solid fa-train"
         icon-color: "#8E8CD8"
@@ -259,3 +259,19 @@ leaflet:
         lat: 59.35098473792899
         lon: 18.02378243706668
         popup: "Karolinskavägen<br> 17164 Solna"
+  tartu:
+    markers:
+      - tooltip: Venue
+        icon: "fa-solid fa-briefcase"
+        icon-color: "#E74856"
+        lat: 58.385481
+        lon: 26.724761
+        popup: "Rooms 2029 and 2049<br>Delta Building<br> Narva mnt 18<br> 51009 Tartu"
+  tallinn:
+    markers:
+      - tooltip: Venue
+        icon: "fa-solid fa-briefcase"
+        icon-color: "#E74856"
+        lat: 59.396034
+        lon: 24.671816
+        popup: "Tallinn University of Technology<br> Ehitajate tee 5<br> 12616 Tallinn"

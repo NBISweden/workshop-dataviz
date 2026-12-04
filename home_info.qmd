@@ -20,6 +20,25 @@ team:
         Bioinformatician,  
         NBIS,  
         Lund University
+    - name: Jeanette Tångrot
+      image: assets/images/profile/jeanette-tangrot.webp
+      description: |
+        Bioinformatician,  
+        NBIS,  
+        Umeå University
+    - name: Diana Pilvar
+      image: assets/images/profile/diana-pilvar.webp
+      description: |
+        Data Manager,  
+        Elixir-Estonia,  
+        University of Tartu
+    - name: Agne Velthut-Meikas
+      image: assets/images/profile/agne-velthut-meikas.webp
+      description: |
+        Associate Professor,  
+        Elixir-Estonia,  
+        Tallinn University of Technology
+    
 filters:
   - leaflet
   - team
@@ -37,30 +56,59 @@ filters:
 <!-- additional practical information -->
 {{< include assets/locations/_lund_fm.qmd >}}
 
+## Umeå
+
+{{< leaflet umea >}}
+
+{{< include assets/locations/_umea.qmd >}}
+
+## Tartu
+
+{{< leaflet tartu >}}
+
+{{< include assets/locations/_tartu.qmd >}}
+
+## Tallinn
+
+{{< leaflet tallinn >}}
+
+{{< include assets/locations/_tallinn.qmd >}}
+
 :::
 
-### Lunch
-
-The lunches during the course will be provided at **Cafe Bryggan** located at the **IKDC** building which is a 10 minute walk from the course. The restaurant menu can be found [here](https://mersmak.me/vara-stallen/bryggan/).
-
-### Dinner
-
-The dinner will be at **Lundabryggeriets Ölkällare**, a local brewery and restaurant located in Lund. The address is Sankt Laurentiigatan 5 A, 222 21 Lund. The restaurant is a 10-15 minute walk from the course venue. The menu can be found [here](https://lundabryggeriet.se/olkallaren/). We will walk there together from the course venue at 17:00. 
+```{=html}
+<script>
+// leaflet maps in hidden tabs render at 0x0; resize them when their tab is shown
+document.addEventListener("shown.bs.tab", function () {
+  (window.__quartoLeafletMaps || []).forEach(function (m) { m.invalidateSize(); });
+});
+</script>
+```
 
 ## Organizers
 
 <!-- organizers info up in the yaml matter -->
 {{< team profiles >}}
+```{=html}
+<style>
+.quarto-team { --team-dim: 140px; }
+.quarto-team .team-parent { gap: 0.75rem; }
+.quarto-team .team-child .name { font-size: 0.9rem; }
+.quarto-team .team-description { font-size: 0.8rem; }
+</style>
+```
 
 ## Contact
 
-This workshop is run by the **National Bioinformatics Infrastructure Sweden (NBIS)**. NBIS is a platform that is part of **SciLifeLab**.
+This workshop is run by the **National Bioinformatics Infrastructure Sweden (NBIS)** in colloboration with **Elixir-Estonia**. NBIS is a platform that is part of **SciLifeLab** in Sweden.
 
-If you would like to get in touch with us regarding this workshop, please [contact us](mailto:edu.plotting.r%40nbis.se).
+If you would like to get in touch with us regarding this workshop, please contact us with the emails below:
 
+ - [Sweden](mailto:edu.plotting.r%40nbis.se)
+ - [Estonia](mailto:elixir%40ut.ee)
 
 If you would like to get in touch with us regarding the course at GitHub, kindly write to us at the [issues](https://github.com/NBISweden/workshop-dataviz/issues) page.
 
 ***
 
-![](assets/logos/nbis-scilifelab.svg){height="26px"}
+![](assets/logos/nbis-scilifelab-elixir_est.svg){height="30px"}

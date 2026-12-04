@@ -2,12 +2,13 @@
 
 ## Address
 
-Room UB341  
-Universitetsbiblioteket plan 3  
+Room NAT.D.370  
+Naturvetarhuset plan 3  
 Umeå University  
 90187 Umeå  
 Sweden  
 
+[Mazemap](https://link.mazemap.com/e1MBgNf9)
 :::
 
 [**Umeå city buses**](http://tabussen.nu/ultra/english/): There are several options to pay your bus ticket, including on the bus (credit card only) or in advance either online or using the app, or in the ticket machines at Vasaplan or Umeå Airport. It is cheaper to buy the ticket in advance. More information can be found at [Ultra](https://www.tabussen.nu/ultra/english/where-can-i-buy-tickets/)'s homepage. The bus stop in the city centre is **Vasaplan** and the stops near the course venue are either **Universum** (buses 2, 5, 8 or 9) or **Samhällsvetarhuset** (bus 1). The trip takes about 6-7 min.
@@ -15,3 +16,19 @@ Sweden
 [**Airport bus**](https://www.tabussen.nu/flygbussen/english/): The airport bus (Bus 80) goes from the airport to **Vasaplan** (the city centre), and takes about 8 min. 
 
 The [travel planner](https://www.tabussen.nu/ultra/planera-resa/) can be used to plan your trip.
+
+### Lunch
+
+The location and details will be updated once we have a confirmation.
+
+<!--
+The lunches during the course will be provided at **Cafe Bryggan** located at the **IKDC** building which is a 10 minute walk from the course. The restaurant menu can be found [here](https://mersmak.me/vara-stallen/bryggan/).
+-->
+
+### Dinner
+
+The location and details will be updated once we have a confirmation.
+
+<!--
+The dinner will be at **Lundabryggeriets Ölkällare**, a local brewery and restaurant located in Lund. The address is Sankt Laurentiigatan 5 A, 222 21 Lund. The restaurant is a 10-15 minute walk from the course venue. The menu can be found [here](https://lundabryggeriet.se/olkallaren/). We will walk there together from the course venue at 17:00. 
+-->

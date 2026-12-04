@@ -14,6 +14,12 @@ format: html
 
 The syllabus for this workshop are as follows.
 
+- Beginner level
+  - Handle data in R for visualizations
+  - Apply ggplot grammar to get publication-grade plots
+  - Combine different data and/or different plots
+  - PCA, Heatmaps, Phylogenetic trees and Maps
+
 - Advanced level
   - Using the language of graphics: ggplot2
   - Basic and advanced plotting in ggplot2
@@ -22,15 +28,16 @@ The syllabus for this workshop are as follows.
   - Dynamic plotting with Quarto
   - Interactive web apps with Shiny
 
-- Beginner level
-  - Handle data in R for visualizations
-  - Apply ggplot grammar to get publication-grade plots
-  - Combine different data and/or different plots
-  - PCA, Heatmaps, Phylogenetic trees and Maps
-
 ## Learning outcomes
 
 After this workshop you should be able to:
+
+- Beginner level
+  - Select appropriate chart types to effectively communicate data.
+  - Identify and avoid common data visualisation mistakes.
+  - Handle data in R for visualizations
+  - Apply the grammar efficiently in ggplot to obtain the desired plot
+  - Combine different data and/or different plots that are of publication-grade
 
 - Advanced level
   - Handle data in R for visualizations
@@ -38,11 +45,6 @@ After this workshop you should be able to:
   - Combine different data and/or different plots that are of publication-ready
   - Create interactive documents with Quarto for data exploration and analysis
   - Write your own simple Shiny app in R
-
-- Beginner level
-  - Handle data in R for visualizations
-  - Apply the grammar efficiently in ggplot to obtain the desired plot
-  - Combine different data and/or different plots that are of publication-grade
 
 ## Entry requirements
 
