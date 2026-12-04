@@ -97,4 +97,4 @@ This repo is loosely based on the quarto template [specky](https://github.com/ro
 
 ---
 
-**2025** • NBIS • SciLifeLab
+**2026** • NBIS • SciLifeLab
