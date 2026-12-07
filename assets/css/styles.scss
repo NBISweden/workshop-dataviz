@@ -619,7 +619,8 @@ blockquote,
   background: $secondary;
 }
 
-.timeline-step:last-child::before {
+/* highlight the current step: add .current to that .timeline-step in index.qmd */
+.timeline-step.current::before {
   background: $primary-dark;
   box-shadow: 0 0 0 4px $secondary;
 }

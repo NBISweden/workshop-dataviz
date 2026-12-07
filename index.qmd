@@ -171,8 +171,8 @@ An institutional reference is required for invoicing as NBIS cannot invoice indi
 #### Key dates
 
 ::: {.timeline}
-::: {.timeline-step}
-**04 Dec 2026**  
+::: {.timeline-step .current}
+**04 Dec 2026**
 Applications open
 :::
 
