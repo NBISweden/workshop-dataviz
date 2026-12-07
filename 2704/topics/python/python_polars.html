@@ -357,7 +357,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 <section id="from-a-file" class="level2" data-number="1.1">
 <h2 data-number="1.1" class="anchored" data-anchor-id="from-a-file"><span class="header-section-number">1.1</span> From a file</h2>
-<div id="664a05f1" class="cell" data-execution_count="2">
+<div id="8d12e1f0" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>gc_raw <span class="op">=</span> pl.read_csv(<span class="st">"../../data/counts_raw.txt"</span>, has_header<span class="op">=</span><span class="va">True</span>, separator<span class="op">=</span><span class="st">"</span><span class="ch">\t</span><span class="st">"</span>)</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>gc_raw.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="2">
@@ -486,7 +486,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </section>
 <section id="wide-to-long-format" class="level2" data-number="1.2">
 <h2 data-number="1.2" class="anchored" data-anchor-id="wide-to-long-format"><span class="header-section-number">1.2</span> Wide to Long format</h2>
-<div id="0e0c9a35" class="cell" data-execution_count="3">
+<div id="42e561b4" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>gc_raw_long <span class="op">=</span> gc_raw.unpivot(index<span class="op">=</span>[<span class="st">"Gene"</span>], variable_name<span class="op">=</span><span class="st">"Sample_ID"</span>, value_name<span class="op">=</span><span class="st">"counts"</span>)</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>gc_raw_long.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="3">
@@ -545,7 +545,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </section>
 <section id="joining-metadata" class="level2" data-number="1.3">
 <h2 data-number="1.3" class="anchored" data-anchor-id="joining-metadata"><span class="header-section-number">1.3</span> Joining metadata</h2>
-<div id="327bf3d7" class="cell" data-execution_count="4">
+<div id="742e830f" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>md <span class="op">=</span> pl.read_csv(<span class="st">"../../data/metadata.csv"</span>, has_header<span class="op">=</span><span class="va">True</span>, separator<span class="op">=</span><span class="st">";"</span>)</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>md.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="4">
@@ -615,7 +615,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="2661d7a0" class="cell" data-execution_count="5">
+<div id="667940f1" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>gc_raw_all <span class="op">=</span> gc_raw_long.join(md, on<span class="op">=</span><span class="st">"Sample_ID"</span>, how<span class="op">=</span><span class="st">"left"</span>)</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>gc_raw_all.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="5">
@@ -704,7 +704,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 <section id="seaborn" class="level1" data-number="2">
 <h1 data-number="2"><span class="header-section-number">2</span> Seaborn</h1>
 <p><code>seaborn</code> works with pandas DataFrames. Recent versions of <code>polars</code> (2.x) can no longer be passed to <code>seaborn</code> directly, so we do all the data manipulation in <code>polars</code> and convert to pandas with <code>.to_pandas()</code> (requires <code>pyarrow</code>) only when plotting.</p>
-<div id="fa346941" class="cell" data-execution_count="6">
+<div id="46f7d682" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>sns.scatterplot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>, hue<span class="op">=</span><span class="st">"species"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -715,7 +715,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="43e9e700" class="cell" data-execution_count="7">
+<div id="18950d59" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>sns.regplot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -725,7 +725,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="ae878c2b" class="cell" data-execution_count="8">
+<div id="43aa83f9" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>sns.lmplot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>, hue<span class="op">=</span><span class="st">"species"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -735,7 +735,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="207d4d50" class="cell" data-execution_count="9">
+<div id="b5f98f92" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>sns.lmplot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>, hue<span class="op">=</span><span class="st">"species"</span>, palette<span class="op">=</span><span class="st">'Set2'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -745,7 +745,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="c87dc7b0" class="cell" data-execution_count="10">
+<div id="e071c582" class="cell" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>custom_palette <span class="op">=</span> [<span class="st">'#FF6347'</span>, <span class="st">'#4682B4'</span>, <span class="st">'#8A2BE2'</span>, <span class="st">'#FFD700'</span>]</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>sns.lmplot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>, hue<span class="op">=</span><span class="st">"species"</span>, palette<span class="op">=</span>custom_palette)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -756,7 +756,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="abcc1dff" class="cell" data-execution_count="11">
+<div id="bb77a30e" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>gc_raw_log <span class="op">=</span> gc_raw_all.with_columns([</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    ( pl.col(<span class="st">"counts"</span>).log1p() <span class="op">/</span> np.log(<span class="dv">10</span>) ).alias(<span class="st">"log10_counts"</span>)</span>
@@ -772,7 +772,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 <section id="move-legend" class="level2" data-number="2.1">
 <h2 data-number="2.1" class="anchored" data-anchor-id="move-legend"><span class="header-section-number">2.1</span> move legend</h2>
-<div id="748a4380" class="cell" data-execution_count="12">
+<div id="d2cce246" class="cell" data-execution_count="12">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>p1 <span class="op">=</span> sns.boxplot(data<span class="op">=</span>gc_raw_log.to_pandas(), x<span class="op">=</span><span class="st">"Sample_Name"</span>, y<span class="op">=</span><span class="st">"log10_counts"</span>, hue<span class="op">=</span><span class="st">"Time"</span>)</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>sns.move_legend(p1, <span class="st">"upper left"</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">1</span>, <span class="fl">0.75</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -786,7 +786,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </section>
 <section id="histogram" class="level2" data-number="2.2">
 <h2 data-number="2.2" class="anchored" data-anchor-id="histogram"><span class="header-section-number">2.2</span> Histogram</h2>
-<div id="827a54c6" class="cell" data-execution_count="13">
+<div id="4a3ad6bf" class="cell" data-execution_count="13">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>sns.histplot(data<span class="op">=</span>penguins.to_pandas(), x<span class="op">=</span><span class="st">"flipper_length_mm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -796,7 +796,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="e63230e2" class="cell" data-execution_count="14">
+<div id="a00d73b6" class="cell" data-execution_count="14">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>sns.histplot(data<span class="op">=</span>penguins.to_pandas(), x<span class="op">=</span><span class="st">"flipper_length_mm"</span>, kde<span class="op">=</span><span class="va">True</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -806,7 +806,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="d9a91f8a" class="cell" data-execution_count="15">
+<div id="1234fcee" class="cell" data-execution_count="15">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>sns.histplot(data<span class="op">=</span>penguins.to_pandas(), x<span class="op">=</span><span class="st">"flipper_length_mm"</span>, hue<span class="op">=</span><span class="st">"species"</span>, multiple<span class="op">=</span><span class="st">"stack"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -819,7 +819,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </section>
 <section id="faceting" class="level2" data-number="2.3">
 <h2 data-number="2.3" class="anchored" data-anchor-id="faceting"><span class="header-section-number">2.3</span> Faceting</h2>
-<div id="1e6bd890" class="cell" data-execution_count="16">
+<div id="b4af2b70" class="cell" data-execution_count="16">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.FacetGrid(gc_raw_log.to_pandas(), col<span class="op">=</span><span class="st">"Time"</span>, hue<span class="op">=</span><span class="st">"Time"</span>)</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>g.map_dataframe(sns.boxplot, <span class="st">"Sample_Name"</span>, <span class="st">"log10_counts"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -830,7 +830,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="3e63b080" class="cell" data-execution_count="17">
+<div id="035407ee" class="cell" data-execution_count="17">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.FacetGrid(gc_raw_log.to_pandas(), col<span class="op">=</span><span class="st">"Time"</span>, hue<span class="op">=</span><span class="st">"Time"</span>, sharex<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>g.map_dataframe(sns.boxplot, <span class="st">"Sample_Name"</span>, <span class="st">"log10_counts"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -843,7 +843,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 <section id="dimensional-faceting" class="level3" data-number="2.3.1">
 <h3 data-number="2.3.1" class="anchored" data-anchor-id="dimensional-faceting"><span class="header-section-number">2.3.1</span> 2-dimensional faceting</h3>
-<div id="32bd3d97" class="cell" data-execution_count="18">
+<div id="dfa78dc5" class="cell" data-execution_count="18">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.FacetGrid(penguins.to_pandas(), col<span class="op">=</span><span class="st">"island"</span>, row<span class="op">=</span><span class="st">"species"</span>)</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>g.map_dataframe(sns.scatterplot, <span class="st">"bill_length_mm"</span>, <span class="st">"bill_depth_mm"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -857,7 +857,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </section>
 <section id="pairgrid" class="level3" data-number="2.3.2">
 <h3 data-number="2.3.2" class="anchored" data-anchor-id="pairgrid"><span class="header-section-number">2.3.2</span> PairGrid</h3>
-<div id="a3f8d884" class="cell" data-execution_count="19">
+<div id="dc149380" class="cell" data-execution_count="19">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.PairGrid(penguins.to_pandas(), hue<span class="op">=</span><span class="st">"species"</span>)</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>g.<span class="bu">map</span>(sns.scatterplot)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -869,7 +869,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 <p>let us remove the <code>year</code> column as it is not numeric.</p>
-<div id="01222cc8" class="cell" data-execution_count="20">
+<div id="fa2c4e67" class="cell" data-execution_count="20">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>penguins_no_year <span class="op">=</span> penguins.drop(<span class="st">"year"</span>)</span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.PairGrid(penguins_no_year.to_pandas(), hue<span class="op">=</span><span class="st">"species"</span>)</span>
 <span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>g.<span class="bu">map</span>(sns.scatterplot)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -881,7 +881,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="d09c4763" class="cell" data-execution_count="21">
+<div id="45175063" class="cell" data-execution_count="21">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.PairGrid(penguins_no_year.to_pandas(), hue<span class="op">=</span><span class="st">"species"</span>)</span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>g.map_diag(sns.histplot)</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>g.map_offdiag(sns.scatterplot)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -893,7 +893,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="1785e67b" class="cell" data-execution_count="22">
+<div id="42e3e7e0" class="cell" data-execution_count="22">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> sns.PairGrid(penguins_no_year.to_pandas(), hue<span class="op">=</span><span class="st">"species"</span>)</span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>g.map_diag(sns.histplot, kde<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>g.map_upper(sns.scatterplot)</span>
@@ -909,7 +909,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 <p><code>PairGrid</code> is very flexible and allows you to use different types of plots on the diagonal, upper and lower triangle of the grid. You can also customize the appearance of the plots using the <code>map</code> method.</p>
 <p>There is also a higher-level interface called <code>pairplot</code> that provides a simpler way to create pairwise plots. It is essentially a wrapper around <code>PairGrid</code> that uses scatterplots for the off-diagonal and histograms for the diagonal by default.</p>
 <p>As with the other <code>seaborn</code> functions, we pass the data as a pandas DataFrame.</p>
-<div id="27483505" class="cell" data-execution_count="23">
+<div id="8f121679" class="cell" data-execution_count="23">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>sns.pairplot(penguins_no_year.to_pandas(), hue<span class="op">=</span><span class="st">"species"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -923,7 +923,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </section>
 <section id="text-annotations" class="level2" data-number="2.4">
 <h2 data-number="2.4" class="anchored" data-anchor-id="text-annotations"><span class="header-section-number">2.4</span> Text annotations</h2>
-<div id="6a9a2785" class="cell" data-execution_count="24">
+<div id="2c0bbadd" class="cell" data-execution_count="24">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn.objects <span class="im">as</span> so</span>
 <span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>    so.Plot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>, color<span class="op">=</span><span class="st">"species"</span>)</span>
@@ -937,7 +937,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="656a09c8" class="cell" data-execution_count="25">
+<div id="a2bb187d" class="cell" data-execution_count="25">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>(</span>
 <span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>    so.Plot(penguins.to_pandas(), x<span class="op">=</span><span class="st">"bill_length_mm"</span>, y<span class="op">=</span><span class="st">"flipper_length_mm"</span>, color<span class="op">=</span><span class="st">"species"</span>, text<span class="op">=</span><span class="st">"sex"</span>)</span>
 <span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>    .add(so.Dot())</span>
@@ -951,7 +951,7 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </div>
 </div>
 </div>
-<div id="35ad980d" class="cell" data-execution_count="26">
+<div id="54b4b36b" class="cell" data-execution_count="26">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> std_err(col: pl.Expr) <span class="op">-&gt;</span> pl.Expr:</span>
 <span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ((col.var() <span class="op">/</span> col.count()).sqrt())</span>
 <span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -982,24 +982,24 @@ pip install polars pyarrow seaborn numpy palmerpenguins</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td>"t0"</td>
-<td>0.560369</td>
-<td>0.002369</td>
-</tr>
-<tr class="even">
-<td>"t2"</td>
-<td>0.605195</td>
-<td>0.002484</td>
-</tr>
-<tr class="odd">
 <td>"t6"</td>
 <td>0.605814</td>
 <td>0.002465</td>
 </tr>
 <tr class="even">
+<td>"t0"</td>
+<td>0.560369</td>
+<td>0.002369</td>
+</tr>
+<tr class="odd">
 <td>"t24"</td>
 <td>0.674977</td>
 <td>0.002619</td>
+</tr>
+<tr class="even">
+<td>"t2"</td>
+<td>0.605195</td>
+<td>0.002484</td>
 </tr>
 </tbody>
 </table>
