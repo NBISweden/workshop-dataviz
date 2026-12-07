@@ -53,18 +53,18 @@ leaflet:
         lat: 55.70669
         lon: 13.18695
         popup: "Centralstation<br> Bangatan 1<br> 22221 Lund"
-      - tooltip: Lunch
-        icon: "fa-solid fa-utensils"
-        icon-color: "#5F9EA0"
-        lat: 55.70685
-        lon: 13.18697
-        popup: "Bryggan Kitchen & Café, IKDC, Formstråket 13, 22362 Lund"
-      - tooltip: Dinner
-        icon: "fa-solid fa-martini-glass-empty"
-        icon-color: "#79AE6F"
-        lat: 55.71507
-        lon: 13.21242
-        popup: "Lundabryggeriets Ölkällare, Sankt Laurentiigatan 5 A, 22221 Lund"
+      # - tooltip: Lunch
+      #   icon: "fa-solid fa-utensils"
+      #   icon-color: "#5F9EA0"
+      #   lat: 55.714945
+      #   lon: 13.212430
+      #   popup: "Bryggan Kitchen & Café, IKDC, Formstråket 13, 22362 Lund"
+      # - tooltip: Dinner
+      #   icon: "fa-solid fa-martini-glass-empty"
+      #   icon-color: "#79AE6F"
+      #   lat: 55.709219
+      #   lon: 13.192354
+      #   popup: "Lundabryggeriets Ölkällare, Sankt Laurentiigatan 5 A, 22221 Lund"
       - tooltip: Hotel Lundia
         icon: "fa-solid fa-bed"
         icon-color: "#0078D7"
