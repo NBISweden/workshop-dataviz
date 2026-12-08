@@ -244,11 +244,20 @@ Workshop week (Tuesday to Thursday)
 ::: {.details-section .hero }
 {{< fa circle-check >}} Applications are now open
 
-[{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}} Tartu, Tallinn]{.detail}
+[{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}} Tartu]{.detail}
 
 [[[{{< fa square-pen >}} Tartu]{.large .text-whitesmoke}](https://forms.gle/NAfKG2SFK3gmzptF8){target="_blank" rel="noopener"}]{.btn .btn-primary}
 
-[[[{{< fa square-pen >}} Tallinn]{.large .text-whitesmoke}](https://forms.gle/NAfKG2SFK3gmzptF8){target="_blank" rel="noopener"}]{.btn .btn-primary}
+:::
+
+::: {.details-section .hero }
+{{< fa circle-exclamation >}} Applications are yet to open
+
+[{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}}  Tallinn]{.detail}
+
+[[[{{< fa square-pen >}} Tallinn]{.large .text-whitesmoke}](){target="_blank" rel="noopener"}]{.btn .btn-primary}
+:::
+
 :::
 
 :::
@@ -268,7 +277,7 @@ Course materials and practical information for each workshop instance.
 ::: {.details-section}
 #### Get in touch
 
-Organizers [[Sweden](mailto:edu.plotting.r@nbis.se)]{.badge .badge-tertiary} [[Estonia](mailto:diana.pilvar@ut.ee)]{.badge .badge-tertiary}
+Email us : [[Sweden](mailto:edu.plotting.r@nbis.se)]{.badge .badge-tertiary} [[Estonia](mailto:diana.pilvar@ut.ee)]{.badge .badge-tertiary}
 :::
 
 ::: {.details-section}
