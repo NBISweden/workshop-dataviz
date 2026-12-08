@@ -109,7 +109,7 @@ After this workshop, you should be able to:
 ::: {.detail-list}
 - **Audience:** PhD students, postdocs and researchers in life sciences, healthcare and related fields
 - **Background:** Basic R experience needed
-- **Eligibility:** Swedish applicants are prioritized; international applicants are welcome
+- **Eligibility:** Swedish and Estonian applicants are prioritized; international applicants are welcome
 - **Research:** To get the most from the workshop, one could try visualizing their own data during the course and we can help you. 
 :::
 :::
@@ -208,7 +208,51 @@ Workshop week (Tuesday to Thursday)
 
 ### Estonia
 
+::: {.details-section .fees}
+
+#### Course fees
+
+::: {}
+[On-site]{.fee-mode} Academia, healthcare and government institutions from Estonia
+
+**FREE**
 :::
+Course is free for participants. Course is funded by Core infrastructure grant by [ETAG](https://www.etag.ee/en/).
+:::
+
+::: {.details-section}
+
+#### Key dates
+
+::: {.timeline}
+::: {.timeline-step .current}
+**08 Dec 2026**
+Applications open
+:::
+
+::: {.timeline-step}
+**05 APR 2027**  
+Applications close
+:::
+
+::: {.timeline-step}
+**27-29 Apr 2027**  
+Workshop week (Tuesday to Thursday)
+:::
+:::
+
+::: {.details-section .hero }
+{{< fa circle-check >}} Applications are now open
+
+[{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}} Tartu, Tallinn]{.detail}
+
+[[[{{< fa square-pen >}} Tartu]{.large .text-whitesmoke}](https://forms.gle/NAfKG2SFK3gmzptF8){target="_blank" rel="noopener"}]{.btn .btn-primary}
+
+[[[{{< fa square-pen >}} Tallinn]{.large .text-whitesmoke}](https://forms.gle/NAfKG2SFK3gmzptF8){target="_blank" rel="noopener"}]{.btn .btn-primary}
+:::
+
+:::
+
 
 ## Instances
 
@@ -224,7 +268,7 @@ Course materials and practical information for each workshop instance.
 ::: {.details-section}
 #### Get in touch
 
-Lokeshwaran Manoharan & Katja Kozjek [[edu.plotting.r@nbis.se](mailto:edu.plotting.r@nbis.se)]{.badge .badge-tertiary}
+Organizers [[Sweden](mailto:edu.plotting.r@nbis.se)]{.badge .badge-tertiary} [[Estonia](mailto:diana.pilvar@ut.ee)]{.badge .badge-tertiary}
 :::
 
 ::: {.details-section}
