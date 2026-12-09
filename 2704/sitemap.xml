@@ -2,126 +2,126 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/python/python_polars.html</loc>
-    <lastmod>2026-12-08T13:31:23.795Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.479Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/lab_download.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/ggplot/slide_gg1.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/ggplot/lab_pca.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/ggplot/lab_gg1.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/dynamic_plotting/lab_dynamic_plot1.html</loc>
-    <lastmod>2026-12-08T13:31:23.660Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.339Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Shiny/slide_shiny2.html</loc>
-    <lastmod>2026-12-08T13:31:23.629Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.311Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Shiny/lab_shiny3.html</loc>
-    <lastmod>2026-12-08T13:31:23.629Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.311Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Shiny/lab_shiny1.html</loc>
-    <lastmod>2026-12-08T13:31:23.628Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.311Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Quarto/slide_quarto1.html</loc>
-    <lastmod>2026-12-08T13:31:23.599Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.280Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Quarto/lab_quarto1.html</loc>
-    <lastmod>2026-12-08T13:31:23.599Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.280Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/index.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.215Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_schedule.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.215Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_info.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.214Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_contents.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.214Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/data/Installation_check/installation_check.html</loc>
-    <lastmod>2026-12-08T13:31:23.455Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.136Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_coc.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.214Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_faq.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.214Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_precourse.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.214Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/home_syllabus.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.215Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/other/docker.html</loc>
-    <lastmod>2026-12-08T13:31:23.535Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.215Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Quarto/lab_quarto2.html</loc>
-    <lastmod>2026-12-08T13:31:23.599Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.280Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Quarto/slide_quarto2.html</loc>
-    <lastmod>2026-12-08T13:31:23.599Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.280Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Shiny/lab_shiny2.html</loc>
-    <lastmod>2026-12-08T13:31:23.628Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.311Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Shiny/slide_shiny1.html</loc>
-    <lastmod>2026-12-08T13:31:23.629Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.311Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/Shiny/slide_shiny3.html</loc>
-    <lastmod>2026-12-08T13:31:23.629Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.311Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/dynamic_plotting/slide_dynamic_plot1.html</loc>
-    <lastmod>2026-12-08T13:31:23.660Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.339Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/ggplot/lab_gg2.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/ggplot/lab_sc.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/ggplot/slide_gg2.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
   <url>
     <loc>https://nbisweden.github.io/workshop-dataviz/topics/lab_solutions.html</loc>
-    <lastmod>2026-12-08T13:31:23.783Z</lastmod>
+    <lastmod>2026-12-09T13:34:59.467Z</lastmod>
   </url>
 </urlset>
