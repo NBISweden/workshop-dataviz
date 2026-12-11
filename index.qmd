@@ -255,7 +255,7 @@ Workshop week (Tuesday to Thursday)
 
 [{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}}  Tallinn]{.detail}
 
-[[[{{< fa square-pen >}} Tallinn]{.large .text-whitesmoke}](){target="_blank" rel="noopener"}]{.btn .btn-primary}
+[[[{{< fa square-pen >}} Tallinn]{.large .text-whitesmoke}](https://forms.cloud.microsoft/e/FcGkKHgmLf){target="_blank" rel="noopener"}]{.btn .btn-primary}
 :::
 
 :::
