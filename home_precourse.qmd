@@ -53,7 +53,7 @@ To prepare for the course, you can follow one of the links below to warm up your
 
 ::: {.callout-tip}
  - Beginner-level: [Basic warm-up exercises in R](https://immuntech.github.io/Bioinformatics_Workshop_ImmTech/Data/2019-10-15/R_exercise_Lokesh.html)
- - Advanced-level: [ggplot warm-up](https://nbisweden.github.io/workshop-dataviz/2210/home_content.html#4_Main_lab)
+ - Advanced-level: [ggplot warm-up](https://nbisweden.github.io/Workshop_geneco_2020_05/docs/lab.html#2_Main_lab)
 :::
 
 ## {{< fa solid toolbox >}} Alternative installations with containers

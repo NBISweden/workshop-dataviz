@@ -77,7 +77,7 @@ This data contains averaged scores the different bakers got each week at a cake 
 ## Phylogenetic trees
 
 :::{.callout-tip}
-If you are interested in leaning about how to work with phylogeny in ggplot and R. You can follow some tutorial materials [here](https://nbisweden.github.io/workshop-dataviz/2304/home_content.html#51_Phylogenetic_trees)
+If you are interested in leaning about how to work with phylogeny in ggplot and R. You can follow some tutorial materials [here](https://nbisweden.github.io/Workshop_geneco_2020_05/docs/lab_phylo.html)
 :::
 
 The data required for the phylogenetic trees are already part of the main `data.zip` file, as shown in the directory tree before. The files needed for this exercise are described below:
@@ -89,7 +89,7 @@ The data required for the phylogenetic trees are already part of the main `data.
 ## Map-data with ggmap
 
 :::{.callout-tip}
-If you are interested in leaning about how to work with maps in ggplot and R. You can follow some tutorial materials [here](https://nbisweden.github.io/workshop-dataviz/2304/lab_ggmap.html)
+If you are interested in leaning about how to work with maps in ggplot and R. You can follow some tutorial materials [here](https://nbisweden.github.io/Workshop_geneco_2020_05/docs/lab_ggmap.html)
 :::
 
 The data required for this part of the exercise can be downloaded from [here](https://github.com/NBISweden/workshop-dataviz/raw/main/data/ggmap_data/ggmap_data.zip)
