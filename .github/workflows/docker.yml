@@ -79,6 +79,9 @@ jobs:
             formatted_date=$(date -d "${date_spec}" +'%Y %b')
             printf "<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO}/${directory}/'>%s</a></span></div>\n" "${formatted_date}" >> _instances.qmd
           done
+          printf "<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/${GITHUB_REPOSITORY}/releases/tag/v3.2.0'>2023 Apr</a></span></div>\n" >> _instances.qmd
+          printf "<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/${GITHUB_REPOSITORY}/releases/tag/v3.1.0'>2022 Oct</a></span></div>\n" >> _instances.qmd
+          printf "<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/${GITHUB_REPOSITORY}/releases/tag/v3.0.0'>2022 Apr</a></span></div>\n" >> _instances.qmd
           printf "<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://nbisweden.github.io/Workshop_geneco_2020_05/docs/'>2020 Nov</a></span></div>\n" >> _instances.qmd
           printf '</div>\n' >> _instances.qmd
 
