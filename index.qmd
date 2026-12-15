@@ -251,7 +251,7 @@ Workshop week (Tuesday to Thursday)
 :::
 
 ::: {.details-section .hero }
-{{< fa circle-exclamation >}} Applications are yet to open
+{{< fa circle-exclamation >}} Applications are now open
 
 [{{< fa calendar-days >}} 27-29 April 2027]{.detail} [{{< fa location-dot >}}  Tallinn]{.detail}
 
