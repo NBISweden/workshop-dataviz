@@ -2,8 +2,8 @@
 <div class='workshop-item'><span class='btn btn-tertiary'><a href='https://NBISweden.github.io/workshop-dataviz/2704/'>2027 Apr</a></span></div>
 <div class='workshop-item'><span class='btn btn-tertiary'><a href='https://NBISweden.github.io/workshop-dataviz/2605/'>2026 May</a></span></div>
 <div class='workshop-item'><span class='btn btn-tertiary'><a href='https://NBISweden.github.io/workshop-dataviz/2505/'>2025 May</a></span></div>
-<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/NBISweden/workshop-dataviz/releases/tag/v3.2.0'>2023 Apr</a></span></div>
-<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/NBISweden/workshop-dataviz/releases/tag/v3.1.0'>2022 Oct</a></span></div>
-<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/NBISweden/workshop-dataviz/releases/tag/v3.0.0'>2022 Apr</a></span></div>
+<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/NBISweden/workshop-dataviz/releases/tag/v3.2'>2023 Apr</a></span></div>
+<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/NBISweden/workshop-dataviz/releases/tag/v3.1'>2022 Oct</a></span></div>
+<div class='workshop-item'><span class='btn btn-tertiary'><a href='https://github.com/NBISweden/workshop-dataviz/releases/tag/v3.0'>2022 Apr</a></span></div>
 <div class='workshop-item'><span class='btn btn-tertiary'><a href='https://nbisweden.github.io/Workshop_geneco_2020_05/docs/'>2020 Nov</a></span></div>
 </div>
